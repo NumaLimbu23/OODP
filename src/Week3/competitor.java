@@ -1,4 +1,4 @@
-package Week3;
+package week3;
 
 public class competitor {
     private final int competitorid;

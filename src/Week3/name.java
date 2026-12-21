@@ -1,4 +1,4 @@
-package Week3;
+package week3;
 
 public final class name {
     private final String firstname;

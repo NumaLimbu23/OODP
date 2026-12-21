@@ -1,4 +1,4 @@
-package Week3;
+package week3;
 
 public class competitionrules {
     public static final String ORGANIZATION = "Global Sports League";

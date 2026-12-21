@@ -1,4 +1,4 @@
-package Week3;
+package week3;
 
 public class beginnercompetitor extends xxxcompetitor {
     public beginnercompetitor(int id, name name, String country, int[] scores) {
